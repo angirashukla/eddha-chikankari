@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="170" viewBox="0 0 170 170">
+  <!-- Tileable jaali (lattice) pattern — faint, decorative background -->
+  <defs>
+    <pattern id="jaali" width="170" height="170" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#B08D57" stroke-width="1" opacity="0.22">
+        <!-- diagonal lattice forming diamonds -->
+        <path d="M0 85 L85 0 L170 85 L85 170 Z"/>
+        <path d="M85 0 L170 85 M0 85 L85 170 M85 0 L0 85 M170 85 L85 170"/>
+        <!-- small floral buti at each node -->
+        <g stroke-width="0.9">
+          <circle cx="85" cy="85" r="10"/>
+          <circle cx="85" cy="85" r="3"/>
+          <path d="M85 71 v-8 M85 99 v8 M71 85 h-8 M99 85 h8"/>
+        </g>
+      </g>
+      <g fill="#B08D57" opacity="0.16">
+        <circle cx="0" cy="0" r="2"/>
+        <circle cx="170" cy="0" r="2"/>
+        <circle cx="0" cy="170" r="2"/>
+        <circle cx="170" cy="170" r="2"/>
+        <circle cx="85" cy="0" r="1.6"/>
+        <circle cx="0" cy="85" r="1.6"/>
+        <circle cx="170" cy="85" r="1.6"/>
+        <circle cx="85" cy="170" r="1.6"/>
+      </g>
+    </pattern>
+  </defs>
+  <rect width="170" height="170" fill="url(#jaali)"/>
+</svg>

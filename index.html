@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eddha Chikankari — Hand-embroidered Suits & Sarees from Lucknow</title>
+  <meta name="description" content="Eddha Chikankari — a boutique catalogue of hand-embroidered chikankari suits and sarees, crafted in the Awadhi tradition of Lucknow, Uttar Pradesh." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Google Fonts: Cormorant Garamond (display) + Mukta (body/Devanagari) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Mukta:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="site-header" id="top">
+    <nav class="nav container">
+      <a href="#top" class="wordmark">
+        <span class="wordmark__main">Eddha</span>
+        <span class="wordmark__sub">Chikankari</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#craft">The Craft</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero__inner container">
+      <p class="hero__eyebrow">Awadhi handcraft &middot; Lucknow</p>
+      <h1 class="hero__title">The quiet poetry of<br />chikankari</h1>
+      <p class="hero__lede">
+        Featherlight suits and sarees, embroidered entirely by hand in the
+        centuries-old shadow-work tradition of Uttar Pradesh.
+      </p>
+      <a href="#collection" class="btn btn--primary">View the Collection</a>
+    </div>
+    <div class="scallop" aria-hidden="true"></div>
+  </section>
+
+  <!-- ============ COLLECTION ============ -->
+  <section class="section" id="collection">
+    <div class="container">
+      <div class="section__head">
+        <p class="section__eyebrow">Our Catalogue</p>
+        <h2 class="section__title">The Collection</h2>
+        <p class="section__intro">
+          Each piece is one of a kind, hand-embroidered by our karigars.
+          Prices are indicative &mdash; write to us to enquire or to
+          commission a bespoke order.
+        </p>
+      </div>
+
+      <!-- Filter chips -->
+      <div class="filters" id="filters" role="tablist" aria-label="Filter products by category">
+        <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="chip" data-filter="suit" role="tab" aria-selected="false">Suits</button>
+        <button class="chip" data-filter="saree" role="tab" aria-selected="false">Sarees</button>
+      </div>
+
+      <!-- Product grid (rendered by main.js) -->
+      <div class="grid" id="product-grid" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ============ THE CRAFT ============ -->
+  <img class="divider" src="assets/img/buti-divider.svg" alt="" aria-hidden="true" />
+
+  <section class="section section--craft" id="craft">
+    <div class="container craft">
+      <div class="craft__text">
+        <p class="section__eyebrow">The Craft</p>
+        <h2 class="section__title">Threads of Awadh</h2>
+        <p>
+          <em>Chikankari</em> is the delicate white-on-white embroidery of Lucknow,
+          said to have flowered in the Mughal courts of the seventeenth century.
+          Working untwisted cotton thread across fine muslin, artisans build
+          motifs of jasmine, paisley and vine &mdash; <em>murri</em>, <em>phanda</em>,
+          <em>jaali</em> &mdash; each stitch named, each learned over years.
+        </p>
+        <p>
+          Every Eddha garment passes through many hands: the block-printer who
+          traces the pattern, the embroiderer who fills it, the washerman who
+          lifts the ink away to reveal only thread and cloth. We honour that
+          lineage and the women of Uttar Pradesh who keep it alive.
+        </p>
+      </div>
+      <ul class="craft__facts">
+        <li><span>100%</span> hand-embroidered</li>
+        <li><span>Awadhi</span> Lucknawi tradition</li>
+        <li><span>1 of 1</span> no two pieces alike</li>
+      </ul>
+    </div>
+  </section>
+
+  <img class="divider" src="assets/img/buti-divider.svg" alt="" aria-hidden="true" />
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section--contact" id="contact">
+    <div class="container contact">
+      <div class="section__head">
+        <p class="section__eyebrow">Enquiries</p>
+        <h2 class="section__title">Bring a piece home</h2>
+        <p class="section__intro">
+          We don't sell online just yet. Reach out and we'll share
+          availability, sizing and prices, or begin a custom order with you.
+        </p>
+      </div>
+
+      <!-- REPLACE the placeholder contact details below with the real ones. -->
+      <ul class="contact__list">
+        <li>
+          <span class="contact__label">WhatsApp</span>
+          <!-- REPLACE: put the real number (international format, no + or spaces) in the wa.me link -->
+          <a href="https://wa.me/919999999999" target="_blank" rel="noopener">+91 99999 99999</a>
+        </li>
+        <li>
+          <span class="contact__label">Call</span>
+          <!-- REPLACE -->
+          <a href="tel:+919999999999">+91 99999 99999</a>
+        </li>
+        <li>
+          <span class="contact__label">Email</span>
+          <!-- REPLACE -->
+          <a href="mailto:hello@eddhachikankari.com">hello@eddhachikankari.com</a>
+        </li>
+        <li>
+          <span class="contact__label">Instagram</span>
+          <!-- REPLACE -->
+          <a href="https://instagram.com/eddhachikankari" target="_blank" rel="noopener">@eddhachikankari</a>
+        </li>
+        <li>
+          <span class="contact__label">Atelier</span>
+          <!-- REPLACE -->
+          <span>Hazratganj, Lucknow, Uttar Pradesh</span>
+        </li>
+      </ul>
+      <p class="contact__note">Sample contact details &mdash; to be replaced before launch.</p>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="wordmark wordmark--footer">
+        <span class="wordmark__main">Eddha</span>
+        <span class="wordmark__sub">Chikankari</span>
+      </p>
+      <p class="site-footer__fine">
+        Hand-embroidered in Lucknow, Uttar Pradesh &middot; Catalogue prototype
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

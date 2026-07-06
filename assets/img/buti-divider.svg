@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="60" viewBox="0 0 440 60">
+  <!-- Section divider: central chikan floral buti flanked by tapering vines -->
+  <g fill="none" stroke="#B08D57" stroke-width="1.4" stroke-linecap="round" opacity="0.85">
+    <!-- left vine -->
+    <path d="M8 30 H150"/>
+    <path d="M150 30 q 14 -12 30 0 q -14 12 -30 0" fill="#B08D57" fill-opacity="0.18"/>
+    <circle cx="120" cy="30" r="2.4" fill="#B08D57" stroke="none"/>
+    <circle cx="90"  cy="30" r="2.0" fill="#B08D57" stroke="none"/>
+    <!-- right vine -->
+    <path d="M432 30 H290"/>
+    <path d="M290 30 q -14 -12 -30 0 q 14 12 30 0" fill="#B08D57" fill-opacity="0.18"/>
+    <circle cx="320" cy="30" r="2.4" fill="#B08D57" stroke="none"/>
+    <circle cx="350" cy="30" r="2.0" fill="#B08D57" stroke="none"/>
+
+    <!-- centre flower -->
+    <g transform="translate(220 30)">
+      <ellipse cx="0" cy="-14" rx="5.5" ry="11"/>
+      <ellipse cx="0" cy="14"  rx="5.5" ry="11"/>
+      <ellipse cx="-14" cy="0" rx="11" ry="5.5"/>
+      <ellipse cx="14"  cy="0" rx="11" ry="5.5"/>
+      <ellipse cx="-10" cy="-10" rx="4.5" ry="9" transform="rotate(45 -10 -10)"/>
+      <ellipse cx="10"  cy="-10" rx="4.5" ry="9" transform="rotate(-45 10 -10)"/>
+      <ellipse cx="-10" cy="10"  rx="4.5" ry="9" transform="rotate(-45 -10 10)"/>
+      <ellipse cx="10"  cy="10"  rx="4.5" ry="9" transform="rotate(45 10 10)"/>
+      <circle r="4.5" fill="#B08D57" stroke="none"/>
+    </g>
+  </g>
+</svg>
